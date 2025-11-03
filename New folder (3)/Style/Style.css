@@ -1,0 +1,284 @@
+body {
+    font-family: sans-serif;
+}
+
+.sec1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.R {
+    padding: 0;
+    margin: 0;
+}
+
+.sec2 {
+    background-image: url(../Image/mac.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+}
+
+.span1 {
+    position: absolute;
+    bottom: 52%;
+    left: 2%;
+    font-size: 70px;
+    color: #e5e5e5;
+}
+
+.span2 {
+    position: absolute;
+    bottom: 44%;
+    left: 2%;
+    font-size: 20px;
+    color: #e5e5e5;
+}
+
+.ancor1 {
+    position: absolute;
+    bottom: 34%;
+    left: 2%;
+    font-size: 20px;
+    color: #161818;
+    background-color: #9c9d9e;
+    padding: 15px 20px;
+}
+
+.ancor1:hover {
+    background-color: #cccccc;
+}
+
+.i1 {
+    position: absolute;
+    bottom: 29px;
+    left: 35px;
+    color: #757575;
+    font-size: 18px;
+}
+
+.i2 {
+    position: absolute;
+    bottom: 29px;
+    left: 55px;
+    color: #757575;
+    font-size: 18px;
+}
+
+.i3 {
+    position: absolute;
+    bottom: 29px;
+    left: 75px;
+    color: #757575;
+    font-size: 18px;
+}
+
+.i4 {
+    position: absolute;
+    bottom: 29px;
+    left: 95px;
+    color: #757575;
+    font-size: 18px;
+}
+
+.i5 {
+    position: absolute;
+    bottom: 29px;
+    left: 115px;
+    color: #757575;
+    font-size: 18px;
+}
+
+.i6 {
+    position: absolute;
+    bottom: 29px;
+    left: 135px;
+    color: #757575;
+    font-size: 18px;
+}
+
+.i1:hover {
+    color: rgba(117, 117, 117, .5);
+}
+
+.i2:hover {
+    color: rgba(117, 117, 117, .5);
+}
+
+.i3:hover {
+    color: rgba(117, 117, 117, .5);
+}
+
+.i4:hover {
+    color: rgba(117, 117, 117, .5);
+}
+
+.i5:hover {
+    color: rgba(117, 117, 117, .5);
+}
+
+.i6:hover {
+    color: rgba(117, 117, 117, .5);
+}
+
+.mt-big {
+    margin-top: 140px;
+}
+
+.mb-big {
+    margin-bottom: 70px;
+}
+
+.fs-big {
+    font-size: 60px;
+}
+
+.sec3 {
+    background-color: #f1f1f1;
+    padding: 130px 0px;
+    background-size: cover;
+    width: 98%;
+}
+
+.Para1 {
+    background-color: black;
+    color: white;
+}
+
+.Para1:hover {
+    background-color: #cccccc;
+    color: black;
+}
+
+.margin1 {
+    margin-left: .5%;
+}
+
+.ancor2 {
+    background-color: #f1f1f1;
+    color: #020202;
+}
+
+.ancor2:hover {
+    background-color: #cccccc;
+}
+
+.sec4 {
+    background-color: #616161;
+    padding: 75px 0px;
+}
+
+.image1:hover {
+    opacity: 50%;
+}
+
+.height1 {
+    height: 30px;
+    background-color: #9e9e9e;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.width1 {
+    width: 90%;
+    background-color: #616161;
+}
+
+.width2 {
+    width: 85%;
+    background-color: #616161;
+}
+
+.width3 {
+    width: 75%;
+    background-color: #616161;
+}
+
+.sec5 {
+    background-color: #f1f1f1;
+    padding: 90px 0px 40px 0px;
+}
+.position1{
+    bottom: 15px;
+}
+.sec6{
+    background-color: #616161;
+    padding: 150px 0px;
+}
+.ancor3{
+    background-color: black;
+    color: white;
+}
+.ancor3:hover{
+ background-color: #cccccc;
+ color: black;
+}
+.bg1{
+    background-color: #f1f1f1;
+}
+.ancor4{
+    background-color: black;
+    color: white;
+}
+.ancor4:hover{
+    background-color: #cccccc;
+    color: black;
+}
+.sec7{
+    background-color: #f1f1f1;
+    padding: 140px 0px;
+}
+.sec8{
+    background-color: black;
+    padding: 50px 0px;
+}
+.ancor5{
+    color: black;
+    background-color: white;
+    padding: 10px 5px;
+    width: 150px;
+}
+.bg2{
+    background-color: black;
+}
+.ancor5:hover{
+    background-color: #cccccc;
+}
+.i11,.i12,.i13,.i14,.i15,.i16{
+    color:white ;
+}
+.i11:hover,.i12:hover,.i13:hover,.i14:hover,.i15:hover,.i16:hover{
+    opacity: 50%;
+}
+@media(max-width:768px) {
+    .span1 {
+        position: absolute;
+        bottom: 52%;
+        left: 2%;
+        font-size: 40px;
+        color: #e5e5e5;
+        padding: 30px;
+    }
+
+    .span2 {
+        position: absolute;
+        bottom: 44%;
+        left: 2%;
+        font-size: 20px;
+        color: #e5e5e5;
+        padding: 0px 30px;
+    }
+
+    .ancor1 {
+        position: absolute;
+        bottom: 34%;
+        left: 2%;
+        font-size: 20px;
+        color: #161818;
+        background-color: #9c9d9e;
+        padding: 10px 30px;
+        margin: 0px 30px;
+    }
+}
